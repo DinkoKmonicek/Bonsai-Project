@@ -8,7 +8,7 @@ Landing Page offers some interesting facts. Link to YouTube shows us another int
 
 This is my first milestone project, providing easy navigation across multiple sites, simple esthetics, and basic information users look for.
 
-[Live site - Bonsai](https://dinkokmonicek.github.io/Milestone-Project-1/)
+[Live site - Bonsai]([https://dinkokmonicek.github.io/Milestone-Project-1/](https://dinkokmonicek.github.io/Bonsai-Project/index.html))
 
 ## **Table of Content**
 
